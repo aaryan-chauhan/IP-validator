@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IP Validator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="sticky-header">
+        <div class="logo">IP Validator</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/about">About</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Validate Your IP</h1>
+
+        <div class="toggle-container">
+            <button id="btn-ipv4" class="toggle-btn active">IPv4</button>
+            <button id="btn-ipv6" class="toggle-btn">IPv6</button>
+        </div>
+
+        <div class="input-section">
+            <input type="text" id="ip-input" placeholder="Enter IPv4 Address (e.g., 192.168.1.1)">
+            <button id="validate-btn">Validate</button>
+        </div>
+
+        <div id="loader" class="hidden">
+            <div class="rolling-text">Validating...</div>
+            <div id="rolling-numbers"></div>
+        </div>
+
+        <div id="result-card" class="result-card hidden">
+            <h2 id="result-title"></h2>
+            <p id="result-message"></p>
+        </div>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <script src="{{ url_for('static', filename='loader.js') }}"></script>
+    <script src="{{ url_for('static', filename='background.js') }}"></script>
+</body>
+
+</html>

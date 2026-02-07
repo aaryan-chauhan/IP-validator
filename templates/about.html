@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - IP Validator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="sticky-header">
+        <div class="logo">IP Validator</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/about">About</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container about-container">
+        <h1>About the Project</h1>
+        <div class="card">
+            <p><strong>Name:</strong> Aaryan Chauhan</p>
+            <p><strong>Enrollment Number:</strong> 23002170210013</p>
+            <p><strong>Subject:</strong> Computer Networks</p>
+            <p><strong>Project:</strong> Validation of IP Address</p>
+        </div>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <script src="{{ url_for('static', filename='background.js') }}"></script>
+</body>
+
+</html>

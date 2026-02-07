@@ -1,0 +1,31 @@
+# Python
+venv/
+.env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+Python*
+pip*
+setuptools*
+wheel*
+
+# VS Code
+.vscode/
+
+# Git
+.git/
+.gitignore
+
+# Node
+node_modules/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Anything not needed for deploy
+*.log
+*.zip
+*.rar
+*.7z
